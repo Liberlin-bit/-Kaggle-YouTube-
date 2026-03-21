@@ -873,28 +873,7 @@ python main.py --predict '{"hour": 18, "duration": 600, "category": 1}'
 
 ---
 
-## 贡献指南
 
-欢迎提交Issue和Pull Request！
-
-1. Fork 本仓库
-2. 创建特性分支 (`git checkout -b feature/AmazingFeature`)
-3. 提交更改 (`git commit -m 'Add AmazingFeature'`)
-4. 推送到分支 (`git push origin feature/AmazingFeature`)
-5. 创建Pull Request
-
----
-
-## 许可证
-
-本项目采用 MIT 许可证 - 详见 [LICENSE](LICENSE) 文件
-
----
-
-## 联系方式
-
-- 项目主页：https://github.com/your-username/Stream_analysis
-- 问题反馈：https://github.com/your-username/Stream_analysis/issues
 
 ---
 
